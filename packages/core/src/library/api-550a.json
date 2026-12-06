@@ -1,0 +1,183 @@
+{
+  "id": "api-550a",
+  "name": "API 550A Style 3-Band Stepped EQ",
+  "shortName": "API 550A",
+  "category": "Equalizer",
+  "format": "500-series",
+  "rackUnits": 1,
+  "width": 1000,
+  "height": 260,
+  "description": "3-band proportional-Q stepped equalizer with +/-12 dB detented gain, LF/HF Peak/Shelf switches, and 50 Hz-15 kHz band-pass filter.",
+  "sections": [
+    { "id": "lf_band", "label": "LOW BAND", "x": 42, "width": 258 },
+    { "id": "mf_band", "label": "MID BAND", "x": 308, "width": 258 },
+    { "id": "hf_band", "label": "HIGH BAND", "x": 574, "width": 258 },
+    { "id": "master", "label": "FILTER / IN", "x": 840, "width": 118 }
+  ],
+  "controls": [
+    {
+      "id": "lf_freq",
+      "label": "LF Freq",
+      "type": "switch",
+      "section": "lf_band",
+      "x": 112,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "50", "label": "50 Hz" },
+        { "value": "100", "label": "100 Hz" },
+        { "value": "200", "label": "200 Hz" },
+        { "value": "300", "label": "300 Hz" },
+        { "value": "400", "label": "400 Hz" }
+      ],
+      "default": "100"
+    },
+    {
+      "id": "lf_gain",
+      "label": "LF Gain",
+      "type": "switch",
+      "section": "lf_band",
+      "x": 230,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "-12", "label": "-12 dB" },
+        { "value": "-9", "label": "-9 dB" },
+        { "value": "-6", "label": "-6 dB" },
+        { "value": "-4", "label": "-4 dB" },
+        { "value": "-2", "label": "-2 dB" },
+        { "value": "0", "label": "0 dB" },
+        { "value": "+2", "label": "+2 dB" },
+        { "value": "+4", "label": "+4 dB" },
+        { "value": "+6", "label": "+6 dB" },
+        { "value": "+9", "label": "+9 dB" },
+        { "value": "+12", "label": "+12 dB" }
+      ],
+      "default": "0"
+    },
+    {
+      "id": "lf_shape",
+      "label": "LF Curve",
+      "type": "toggle",
+      "section": "lf_band",
+      "x": 171,
+      "y": 204,
+      "states": ["SHELF", "PEAK"],
+      "default": "SHELF",
+      "style": "toggle"
+    },
+    {
+      "id": "mf_freq",
+      "label": "MF Freq",
+      "type": "switch",
+      "section": "mf_band",
+      "x": 378,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "0.4", "label": "400 Hz" },
+        { "value": "0.8", "label": "800 Hz" },
+        { "value": "1.5", "label": "1.5 kHz" },
+        { "value": "3", "label": "3 kHz" },
+        { "value": "5", "label": "5 kHz" }
+      ],
+      "default": "1.5"
+    },
+    {
+      "id": "mf_gain",
+      "label": "MF Gain",
+      "type": "switch",
+      "section": "mf_band",
+      "x": 496,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "-12", "label": "-12 dB" },
+        { "value": "-9", "label": "-9 dB" },
+        { "value": "-6", "label": "-6 dB" },
+        { "value": "-4", "label": "-4 dB" },
+        { "value": "-2", "label": "-2 dB" },
+        { "value": "0", "label": "0 dB" },
+        { "value": "+2", "label": "+2 dB" },
+        { "value": "+4", "label": "+4 dB" },
+        { "value": "+6", "label": "+6 dB" },
+        { "value": "+9", "label": "+9 dB" },
+        { "value": "+12", "label": "+12 dB" }
+      ],
+      "default": "0"
+    },
+    {
+      "id": "hf_freq",
+      "label": "HF Freq",
+      "type": "switch",
+      "section": "hf_band",
+      "x": 644,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "5", "label": "5 kHz" },
+        { "value": "7", "label": "7 kHz" },
+        { "value": "10", "label": "10 kHz" },
+        { "value": "12.5", "label": "12.5 kHz" },
+        { "value": "15", "label": "15 kHz" }
+      ],
+      "default": "10"
+    },
+    {
+      "id": "hf_gain",
+      "label": "HF Gain",
+      "type": "switch",
+      "section": "hf_band",
+      "x": 762,
+      "y": 98,
+      "size": "sm",
+      "options": [
+        { "value": "-12", "label": "-12 dB" },
+        { "value": "-9", "label": "-9 dB" },
+        { "value": "-6", "label": "-6 dB" },
+        { "value": "-4", "label": "-4 dB" },
+        { "value": "-2", "label": "-2 dB" },
+        { "value": "0", "label": "0 dB" },
+        { "value": "+2", "label": "+2 dB" },
+        { "value": "+4", "label": "+4 dB" },
+        { "value": "+6", "label": "+6 dB" },
+        { "value": "+9", "label": "+9 dB" },
+        { "value": "+12", "label": "+12 dB" }
+      ],
+      "default": "0"
+    },
+    {
+      "id": "hf_shape",
+      "label": "HF Curve",
+      "type": "toggle",
+      "section": "hf_band",
+      "x": 703,
+      "y": 204,
+      "states": ["SHELF", "PEAK"],
+      "default": "SHELF",
+      "style": "toggle"
+    },
+    {
+      "id": "filter_in",
+      "label": "50-15k",
+      "type": "toggle",
+      "section": "master",
+      "x": 899,
+      "y": 98,
+      "states": ["OUT", "IN"],
+      "default": "OUT",
+      "style": "pushbutton"
+    },
+    {
+      "id": "eq_in",
+      "label": "EQ In",
+      "type": "toggle",
+      "section": "master",
+      "x": 899,
+      "y": 204,
+      "states": ["OUT", "IN"],
+      "default": "IN",
+      "style": "pushbutton"
+    }
+  ]
+}

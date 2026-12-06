@@ -1,0 +1,128 @@
+{
+  "id": "custom-rack-1u",
+  "name": "Custom 1U / 500-Series Unit",
+  "shortName": "Custom 1U",
+  "category": "Custom Template",
+  "format": "19-inch",
+  "rackUnits": 1,
+  "width": 1000,
+  "height": 200,
+  "description": "Generic 6-knob + mode + bypass template for logging unlisted outboard hardware or starting a community GitHub PR.",
+  "sections": [
+    { "id": "controls", "label": "CONTROLS (RENAME INLINE OR FORK JSON)", "x": 42, "width": 690 },
+    { "id": "switches", "label": "MODE & BYPASS", "x": 740, "width": 218 }
+  ],
+  "controls": [
+    {
+      "id": "param_1",
+      "label": "Param 1",
+      "type": "knob",
+      "section": "controls",
+      "x": 104,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "param_2",
+      "label": "Param 2",
+      "type": "knob",
+      "section": "controls",
+      "x": 218,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "param_3",
+      "label": "Param 3",
+      "type": "knob",
+      "section": "controls",
+      "x": 332,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "param_4",
+      "label": "Param 4",
+      "type": "knob",
+      "section": "controls",
+      "x": 446,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "param_5",
+      "label": "Param 5",
+      "type": "knob",
+      "section": "controls",
+      "x": 560,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "param_6",
+      "label": "Param 6",
+      "type": "knob",
+      "section": "controls",
+      "x": 674,
+      "y": 106,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "mode",
+      "label": "Mode",
+      "type": "switch",
+      "section": "switches",
+      "x": 804,
+      "y": 106,
+      "size": "sm",
+      "options": [
+        { "value": "A", "label": "A" },
+        { "value": "B", "label": "B" },
+        { "value": "C", "label": "C" },
+        { "value": "D", "label": "D" }
+      ],
+      "default": "A"
+    },
+    {
+      "id": "unit_in",
+      "label": "In / Out",
+      "type": "toggle",
+      "section": "switches",
+      "x": 904,
+      "y": 106,
+      "states": ["OUT", "IN"],
+      "default": "IN",
+      "style": "pushbutton"
+    }
+  ]
+}

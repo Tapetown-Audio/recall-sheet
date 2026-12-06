@@ -1,0 +1,149 @@
+{
+  "id": "pultec-eqp1a",
+  "name": "Pultec EQP-1A Style Program Equalizer",
+  "shortName": "Pultec EQP-1A",
+  "category": "Equalizer",
+  "format": "19-inch",
+  "rackUnits": 3,
+  "width": 1000,
+  "height": 270,
+  "description": "Passive tube program equalizer with simultaneous Low Boost/Atten, Bandwidth, High Boost, and High Atten Shelf.",
+  "sections": [
+    { "id": "low_band", "label": "LOW FREQUENCY", "x": 42, "width": 280 },
+    { "id": "high_band", "label": "HIGH FREQUENCY", "x": 330, "width": 486 },
+    { "id": "master", "label": "IN / OUT", "x": 824, "width": 134 }
+  ],
+  "controls": [
+    {
+      "id": "low_boost",
+      "label": "Low Boost",
+      "type": "knob",
+      "section": "low_band",
+      "x": 112,
+      "y": 96,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 0,
+      "displayMode": "both"
+    },
+    {
+      "id": "low_atten",
+      "label": "Low Atten",
+      "type": "knob",
+      "section": "low_band",
+      "x": 252,
+      "y": 96,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 0,
+      "displayMode": "both"
+    },
+    {
+      "id": "low_freq",
+      "label": "Low CPS",
+      "type": "switch",
+      "section": "low_band",
+      "x": 182,
+      "y": 206,
+      "size": "sm",
+      "options": [
+        { "value": "20", "label": "20 Hz" },
+        { "value": "30", "label": "30 Hz" },
+        { "value": "60", "label": "60 Hz" },
+        { "value": "100", "label": "100 Hz" }
+      ],
+      "default": "60"
+    },
+    {
+      "id": "bandwidth",
+      "label": "Bandwidth",
+      "type": "knob",
+      "section": "high_band",
+      "x": 414,
+      "y": 96,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "high_boost",
+      "label": "High Boost",
+      "type": "knob",
+      "section": "high_band",
+      "x": 574,
+      "y": 96,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 0,
+      "displayMode": "both"
+    },
+    {
+      "id": "high_freq",
+      "label": "High KCS",
+      "type": "switch",
+      "section": "high_band",
+      "x": 574,
+      "y": 206,
+      "size": "sm",
+      "options": [
+        { "value": "3", "label": "3 kHz" },
+        { "value": "4", "label": "4 kHz" },
+        { "value": "5", "label": "5 kHz" },
+        { "value": "8", "label": "8 kHz" },
+        { "value": "10", "label": "10 kHz" },
+        { "value": "12", "label": "12 kHz" },
+        { "value": "16", "label": "16 kHz" }
+      ],
+      "default": "8"
+    },
+    {
+      "id": "high_atten",
+      "label": "High Atten",
+      "type": "knob",
+      "section": "high_band",
+      "x": 734,
+      "y": 96,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 0,
+      "displayMode": "both"
+    },
+    {
+      "id": "atten_sel",
+      "label": "Atten Sel",
+      "type": "switch",
+      "section": "high_band",
+      "x": 734,
+      "y": 206,
+      "size": "sm",
+      "options": [
+        { "value": "5", "label": "5 kHz" },
+        { "value": "10", "label": "10 kHz" },
+        { "value": "20", "label": "20 kHz" }
+      ],
+      "default": "10"
+    },
+    {
+      "id": "eq_in",
+      "label": "EQ In",
+      "type": "toggle",
+      "section": "master",
+      "x": 891,
+      "y": 152,
+      "states": ["OUT", "IN"],
+      "default": "IN",
+      "style": "toggle"
+    }
+  ]
+}

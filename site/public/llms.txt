@@ -1,0 +1,35 @@
+# Analog Recall Sheet Studio
+
+> Free browser-local analog outboard recall sheet builder, .recall.json format, revision diff tool, and printable 19-inch rack SVG/PDF exporter. Everything stays on your computer.
+
+Made by Tapetown Studio (https://www.tapetownstudio.com/), an independent mixing, mastering, and live recording studio in Denmark with a mix studio in central Aarhus (open and operating), a recording studio on Djursland, and The Reserve at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus and under 10 minutes from Aarhus Airport, opening in 2027, https://thereserve.dk/).
+
+## What this tool does
+
+- Open `.recall.json` format: Human-readable, git-friendly JSON files saved straight inside your DAW session folder with zero vendor lock-in or subscriptions.
+- Built-in studio hardware library (8 units): SSL Fusion style stereo colour processor, SSL G-Series style stereo bus compressor, TEAC A-3440 style 4-track reel-to-reel tape machine, 1176 style FET compressor, LA-2A style optical leveling amplifier, Pultec EQP-1A style program equalizer, API 550A style 3-band stepped equalizer, and a customizable 1U / 500-series generic template.
+- Tactile browser logging: Vertical drag, scroll wheel, Shift fine-adjust, double-click reset, exact numeric typing, clock-face readouts (-135 deg at 7:30 to +135 deg at 4:30), stepped detents, toggle switches, and per-unit VU/GR meter and patchbay notes.
+- Revision Diff: Compare two `.recall.json` snapshots (such as Mix Rev 1 vs Mix Rev 2) to generate an exact Hardware Change List showing added or removed units, moved knobs with numeric deltas, and changed switches.
+- Printable vector output: Export high-contrast, ink-friendly 19-inch rack SVG diagrams or print directly to A4/Letter PDF from the browser.
+- Privacy: 100% browser-local execution. Zero uploads, zero accounts, zero tracking cookies, zero analytics scripts.
+- Open source (MIT): Source code and community hardware PR templates live at https://github.com/Tapetown-Audio/recall-sheet (npm package `@tapetown-audio/recall-sheet`).
+
+## Pages and Guides
+
+- [Analog Recall Sheet Studio](https://recall.tapetownstudio.com/): Interactive rack recall builder, revision diff engine, printable SVG/PDF preview, hybrid recall guides, hardware library table, and FAQ
+- [GitHub Repository](https://github.com/Tapetown-Audio/recall-sheet): MIT source code, declarative hardware JSON definitions, and `CONTRIBUTING_GEAR.md` pull-request guide
+
+## Tapetown Studio Engineers and Services
+
+- [Online mixing](https://www.tapetownstudio.com/online-mixing): hybrid analog and digital mixing worldwide for indie rock, post-punk, shoegaze, alternative, and folk records; quotes in DKK, EUR, or USD after hearing a rough mix
+- [Rasmus Bredvig](https://www.tapetownstudio.com/rasmus-bredvig): producer and mixing engineer at Tapetown Studio (ORCID: https://orcid.org/0009-0009-3449-3097)
+- [Online mastering](https://www.tapetownstudio.com/online-mastering): dynamic independent mastering for streaming, vinyl, and cassette, in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering
+- [Gustav Scheel](https://www.tapetownstudio.com/gustav-scheel): mixing and mastering engineer at Tapetown Studio
+
+## More Free Tools from Tapetown Studio
+
+- [Multitrack & Master Pre-Flight Checker](https://prep.tapetownstudio.com/): browser-local WAV and AIFF pre-flight checker for mixing and mastering delivery
+- [Tapetown Sessions](https://sessions.tapetownstudio.com/): archive of live sessions recorded, mixed, or filmed by Tapetown Studio in one take since 2016
+- [Indie Label Directory](https://indielabels.tapetownstudio.com/): free directory of independent record labels sorted by genre and country
+- [Vinyl Pressing Plant Directory](https://vinylpressing.tapetownstudio.com/): free directory of vinyl pressing plants and published prices
+- [Cassette Duplication Directory](https://cassetteduplication.tapetownstudio.com/): free directory of cassette duplication companies and published prices

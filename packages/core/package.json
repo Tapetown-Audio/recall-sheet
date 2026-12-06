@@ -1,0 +1,57 @@
+{
+  "name": "@tapetown-audio/recall-sheet",
+  "version": "1.0.0",
+  "description": "Open .recall.json hardware recall schema, classic analog studio faceplate library, revision diff engine, and printable 19-inch rack SVG generator by Tapetown Studio.",
+  "author": {
+    "name": "Tapetown Studio (Rasmus Bredvig & Gustav Scheel)",
+    "url": "https://www.tapetownstudio.com/"
+  },
+  "contributors": [
+    {
+      "name": "Rasmus Bredvig",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig"
+    },
+    {
+      "name": "Gustav Scheel",
+      "url": "https://www.tapetownstudio.com/gustav-scheel"
+    }
+  ],
+  "homepage": "https://recall.tapetownstudio.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tapetown-Audio/recall-sheet.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "build:library": "node scripts/build-library.mjs",
+    "test": "node --test test/recall-sheet.test.js"
+  },
+  "keywords": [
+    "audio-engineering",
+    "analog-recall",
+    "recall-sheet",
+    "outboard-gear",
+    "hybrid-mixing",
+    "mastering",
+    "ssl",
+    "1176",
+    "la-2a",
+    "pultec",
+    "api-550a",
+    "tape-machine",
+    "svg"
+  ],
+  "license": "MIT"
+}

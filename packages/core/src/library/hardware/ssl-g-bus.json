@@ -1,0 +1,143 @@
+{
+  "id": "ssl-g-bus",
+  "name": "SSL G-Series-Style Stereo Bus Compressor",
+  "shortName": "SSL G-Bus",
+  "category": "Bus Compressor",
+  "format": "19-inch",
+  "rackUnits": 1,
+  "width": 1000,
+  "height": 215,
+  "description": "Classic 1U VCA stereo mix bus compressor with stepped Attack, Release (including Auto), Ratio, Sidechain HPF, Threshold, and Makeup Gain.",
+  "sections": [
+    { "id": "dynamics", "label": "THRESHOLD & MAKEUP", "x": 54, "width": 236 },
+    { "id": "timing", "label": "TIMING & RATIO", "x": 296, "width": 360 },
+    { "id": "sidechain", "label": "SIDECHAIN & ROUTING", "x": 662, "width": 286 }
+  ],
+  "controls": [
+    {
+      "id": "threshold",
+      "label": "Threshold",
+      "section": "dynamics",
+      "type": "knob",
+      "x": 116,
+      "y": 118,
+      "size": "lg",
+      "min": -20,
+      "max": 20,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -20, "label": "-20" },
+        { "value": -10, "label": "-10" },
+        { "value": 0, "label": "0" },
+        { "value": 10, "label": "+10" },
+        { "value": 20, "label": "+20" }
+      ]
+    },
+    {
+      "id": "makeup",
+      "label": "Makeup",
+      "section": "dynamics",
+      "type": "knob",
+      "x": 232,
+      "y": 118,
+      "size": "lg",
+      "min": 0,
+      "max": 20,
+      "step": 0.5,
+      "default": 2,
+      "unit": "dB",
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" },
+        { "value": 15, "label": "15" },
+        { "value": 20, "label": "20" }
+      ]
+    },
+    {
+      "id": "attack",
+      "label": "Attack",
+      "section": "timing",
+      "type": "switch",
+      "x": 362,
+      "y": 118,
+      "size": "md",
+      "options": ["0.1 ms", "0.3 ms", "1 ms", "3 ms", "10 ms", "30 ms"],
+      "default": "10 ms"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "section": "timing",
+      "type": "switch",
+      "x": 476,
+      "y": 118,
+      "size": "md",
+      "options": ["0.1 s", "0.3 s", "0.6 s", "1.2 s", "AUTO"],
+      "default": "AUTO"
+    },
+    {
+      "id": "ratio",
+      "label": "Ratio",
+      "section": "timing",
+      "type": "switch",
+      "x": 590,
+      "y": 118,
+      "size": "md",
+      "options": ["2:1", "4:1", "10:1"],
+      "default": "4:1"
+    },
+    {
+      "id": "sc_hpf",
+      "label": "SC HPF",
+      "section": "sidechain",
+      "type": "switch",
+      "x": 728,
+      "y": 118,
+      "size": "md",
+      "options": ["OFF", "60 Hz", "90 Hz", "120 Hz", "185 Hz"],
+      "default": "OFF"
+    },
+    {
+      "id": "comp_in",
+      "label": "Comp In",
+      "section": "sidechain",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 826,
+      "y": 92,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "IN"
+    },
+    {
+      "id": "ext_sc",
+      "label": "Ext SC",
+      "section": "sidechain",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 904,
+      "y": 92,
+      "states": ["INT", "EXT"],
+      "activeState": "EXT",
+      "default": "INT"
+    },
+    {
+      "id": "fade",
+      "label": "Auto Fade",
+      "section": "sidechain",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 865,
+      "y": 154,
+      "states": ["OFF", "AUTO"],
+      "activeState": "AUTO",
+      "default": "OFF"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "teac-3440",
+  "name": "TEAC 3440 / 4-Track 1/4-Inch Tape Machine",
+  "shortName": "TEAC 3440",
+  "category": "Tape Machine",
+  "format": "tape-deck",
+  "rackUnits": 3,
+  "width": 1000,
+  "height": 390,
+  "description": "Four-channel 1/4-inch reel-to-reel analog tape recorder with 7.5/15 IPS transport speed, pitch varispeed, calibration fluxivity, tape formula, and Ch 1-4 Line Input and Output trim controls.",
+  "sections": [
+    { "id": "transport", "label": "TRANSPORT & CALIBRATION", "x": 54, "width": 324 },
+    { "id": "input_levels", "label": "LINE INPUT LEVELS (CH 1-4)", "x": 386, "width": 278 },
+    { "id": "output_levels", "label": "OUTPUT LEVELS (CH 1-4)", "x": 672, "width": 276 }
+  ],
+  "controls": [
+    {
+      "id": "tape_speed",
+      "label": "Speed",
+      "section": "transport",
+      "type": "toggle",
+      "style": "toggle",
+      "x": 106,
+      "y": 108,
+      "states": ["7.5 IPS", "15 IPS"],
+      "activeState": "15 IPS",
+      "default": "15 IPS"
+    },
+    {
+      "id": "reel_size",
+      "label": "Reel Size",
+      "section": "transport",
+      "type": "toggle",
+      "style": "toggle",
+      "x": 208,
+      "y": 108,
+      "states": ["7 IN", "10.5 IN"],
+      "activeState": "10.5 IN",
+      "default": "10.5 IN"
+    },
+    {
+      "id": "monitor_mode",
+      "label": "Monitor",
+      "section": "transport",
+      "type": "toggle",
+      "style": "toggle",
+      "x": 312,
+      "y": 108,
+      "states": ["SOURCE", "TAPE"],
+      "activeState": "TAPE",
+      "default": "TAPE"
+    },
+    {
+      "id": "pitch_control",
+      "label": "Pitch Varispeed",
+      "section": "transport",
+      "type": "knob",
+      "x": 116,
+      "y": 236,
+      "size": "md",
+      "min": -6,
+      "max": 6,
+      "step": 0.5,
+      "default": 0,
+      "unit": "%",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -6, "label": "-6%" },
+        { "value": 0, "label": "0" },
+        { "value": 6, "label": "+6%" }
+      ]
+    },
+    {
+      "id": "tape_formula",
+      "label": "Tape Stock",
+      "section": "transport",
+      "type": "switch",
+      "x": 218,
+      "y": 236,
+      "size": "sm",
+      "options": ["SM911", "SM900", "LPR35", "250", "456"],
+      "default": "SM911"
+    },
+    {
+      "id": "cal_flux",
+      "label": "Cal Flux",
+      "section": "transport",
+      "type": "switch",
+      "x": 318,
+      "y": 236,
+      "size": "sm",
+      "options": ["185 nWb", "250 nWb", "320 nWb", "355 nWb"],
+      "default": "250 nWb"
+    },
+    {
+      "id": "pitch_enable",
+      "label": "Pitch",
+      "section": "transport",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 146,
+      "y": 338,
+      "states": ["FIX", "VAR"],
+      "activeState": "VAR",
+      "default": "FIX"
+    },
+    {
+      "id": "simul_sync",
+      "label": "Simul-Sync",
+      "section": "transport",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 274,
+      "y": 338,
+      "states": ["OFF", "CH 1-2", "CH 1-4"],
+      "activeState": "CH 1-2",
+      "default": "OFF"
+    },
+    {
+      "id": "ch1_input",
+      "label": "Ch 1 In (L)",
+      "section": "input_levels",
+      "type": "knob",
+      "x": 456,
+      "y": 140,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 6,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch2_input",
+      "label": "Ch 2 In (R)",
+      "section": "input_levels",
+      "type": "knob",
+      "x": 592,
+      "y": 140,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 6,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch3_input",
+      "label": "Ch 3 In",
+      "section": "input_levels",
+      "type": "knob",
+      "x": 456,
+      "y": 292,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 0,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch4_input",
+      "label": "Ch 4 In",
+      "section": "input_levels",
+      "type": "knob",
+      "x": 592,
+      "y": 292,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 0,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch1_output",
+      "label": "Ch 1 Out (L)",
+      "section": "output_levels",
+      "type": "knob",
+      "x": 742,
+      "y": 140,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 6,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch2_output",
+      "label": "Ch 2 Out (R)",
+      "section": "output_levels",
+      "type": "knob",
+      "x": 878,
+      "y": 140,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 6,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch3_output",
+      "label": "Ch 3 Out",
+      "section": "output_levels",
+      "type": "knob",
+      "x": 742,
+      "y": 292,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 0,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "ch4_output",
+      "label": "Ch 4 Out",
+      "section": "output_levels",
+      "type": "knob",
+      "x": 878,
+      "y": 292,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 0,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    }
+  ]
+}

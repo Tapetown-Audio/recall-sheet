@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analog Recall Sheet Studio (.recall.json &amp; Printable SVG/PDF) | Tapetown Studio</title>
+<meta name="description" content="Free browser-local analog outboard recall sheet builder. Log rotary knobs, stepped detents, switches, and tape notes as portable .recall.json files, diff mix revisions, and print crisp 19-inch rack SVG/PDF recall sheets.">
+<link rel="canonical" href="https://recall.tapetownstudio.com/">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tapetown Studio">
+<meta property="og:title" content="Analog Recall Sheet Studio (.recall.json &amp; Printable SVG/PDF)">
+<meta property="og:description" content="Log analog compressors, EQs, and tape machines in your browser. Save .recall.json inside your DAW folder, diff Mix Rev 1 vs Rev 2, and print clean vector recall sheets.">
+<meta property="og:url" content="https://recall.tapetownstudio.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Analog Recall Sheet Studio | Tapetown Studio">
+<meta name="twitter:description" content="Open .recall.json analog outboard recall builder, revision diff engine, and printable 19-inch rack SVG/PDF sheets. Runs 100% locally in your browser.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.tapetownstudio.com/#organization",
+      "name": "Tapetown Studio",
+      "alternateName": ["Tapetown", "TapeTown"],
+      "url": "https://www.tapetownstudio.com/",
+      "logo": "https://static.wixstatic.com/media/e386b1_4312bd4026a142abb2116891d058d692~mv2.png",
+      "description": "Independent mixing, mastering, and live recording studio in Denmark with a mix studio in central Aarhus, a recording studio on Djursland, and The Reserve at Friland on Djursland inside Mols Bjerge National Park opening in 2027.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Aarhus",
+        "addressCountry": "DK"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@Tapetown",
+        "https://www.instagram.com/_tapetown_/",
+        "https://www.facebook.com/Tapetown/",
+        "https://www.discogs.com/label/1115952-Tapetown-Studio",
+        "https://www.wikidata.org/wiki/Q141609879",
+        "https://musicbrainz.org/place/3ca874cb-f20a-45b9-a1b9-62f84a5beb29",
+        "https://github.com/Tapetown-Audio"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.tapetownstudio.com/#rasmus-bredvig",
+      "name": "Rasmus Bredvig",
+      "jobTitle": "Producer and mixing engineer",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig",
+      "sameAs": [
+        "https://orcid.org/0009-0009-3449-3097"
+      ],
+      "worksFor": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.tapetownstudio.com/#gustav-scheel",
+      "name": "Gustav Scheel",
+      "jobTitle": "Mixing and mastering engineer",
+      "url": "https://www.tapetownstudio.com/gustav-scheel",
+      "worksFor": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://recall.tapetownstudio.com/#app",
+      "name": "Analog Recall Sheet Studio",
+      "url": "https://recall.tapetownstudio.com/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires a modern browser with ES Modules and SVG support",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free browser-local analog outboard recall sheet builder using the open .recall.json format. Build custom 19-inch racks, compare Mix Rev 1 vs Rev 2 hardware changes, and print clean vector SVG/PDF recall sheets with zero uploads.",
+      "featureList": [
+        "Open .recall.json portable recall file format for DAW project folders",
+        "8 built-in studio hardware faceplates (SSL Fusion, SSL G-Bus, TEAC 3440, 1176 FET, LA-2A Opto, Pultec EQP-1A, API 550A, Custom 1U)",
+        "Tactile rotary knobs with vertical drag, scroll wheel, Shift fine-adjust, double-click reset, exact typing, and clock-face readouts",
+        "Stepped detents, ratios, frequencies, time constants, and 2-way or 3-way toggle switches",
+        "Revision Diff engine comparing two .recall.json snapshots into a Hardware Change List",
+        "High-contrast, ink-friendly printable 19-inch rack vector SVG and Print-to-PDF output",
+        "Markdown and plain-text recall summaries for DAW notes",
+        "100% browser-local execution with zero tracking, accounts, or servers"
+      ],
+      "publisher": { "@id": "https://www.tapetownstudio.com/#organization" },
+      "author": [
+        { "@id": "https://www.tapetownstudio.com/#rasmus-bredvig" },
+        { "@id": "https://www.tapetownstudio.com/#gustav-scheel" }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://recall.tapetownstudio.com/#source",
+      "name": "@tapetown-audio/recall-sheet",
+      "description": "Zero-dependency ESM library and open .recall.json schema for analog outboard recall sheets, hardware revision diffs, and printable 19-inch rack SVG diagrams.",
+      "codeRepository": "https://github.com/Tapetown-Audio/recall-sheet",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "JavaScript",
+      "runtimePlatform": "Node.js, Web Browser",
+      "version": "1.0.0",
+      "author": [
+        { "@id": "https://www.tapetownstudio.com/#rasmus-bredvig" },
+        { "@id": "https://www.tapetownstudio.com/#gustav-scheel" }
+      ],
+      "publisher": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://recall.tapetownstudio.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my session recall data uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Recall Sheet Studio runs 100% locally in your browser. Your .recall.json files, SVG exports, and session notes stay on your own computer. The site uses no accounts, cloud databases, tracking cookies, or analytics scripts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use .recall.json instead of phone photos of my rack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phone photos suffer from camera parallax, glare on glossy knobs, and hidden switch positions, and they get buried in a camera roll months later. A plain .recall.json file lives right next to your DAW project file, records exact clock-face and stepped dB values plus VU/GR readings, and lets you diff Mix Rev 1 against Mix Rev 2 in seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do clock-face logging and stepped dB logging work together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continuous potentiometers on units like an 1176, LA-2A, Pultec, or tape deck trim knob are logged with both their panel number and their 270-degree clock-face position (-135 deg at 7:30 through 12:00 to +135 deg at 4:30). Detented controls like SSL G-Bus attack/release/ratio or API 550A frequencies lock straight to their exact stepped positions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Revision Diff work between Mix Rev 1 and Mix Rev 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Save a .recall.json snapshot when you print Mix Rev 1, then save a second snapshot after revision tweaks. Drop both files into the Revision Diff tab to get an exact Hardware Change List showing only the units added or removed and the specific knobs or switches that moved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I log an outboard compressor or EQ that is not in the built-in library?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add the Custom 1U / 500-Series Unit template, click Customize Labels to rename its controls inline, and save your .recall.json file (your custom layout embeds right inside the file). You can also add a permanent faceplate for everyone by opening a small JSON pull request on GitHub."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I print clean recall sheets without wasting dark ink?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Click Print / Save PDF or Export Printable .svg to generate a white-paper, high-contrast black-line 19-inch rack vector diagram formatted for A4 and Letter printers."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">skip to the content</a>
+
+<div class="page">
+<div class="wrap">
+
+<header class="site-head">
+  <div>
+    <a class="site-name" href="/">Analog Recall Sheet Studio</a>
+    <div class="tagline">open .recall.json rack logger, revision diff, and printable SVG/PDF sheets</div>
+  </div>
+  <nav class="site-nav" aria-label="Page sections">
+    <a href="#workspace">Workspace</a>
+    <a href="#guide-hybrid">Recall Guide</a>
+    <a href="#hardware-library">Hardware</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://github.com/Tapetown-Audio/recall-sheet" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main id="content">
+<section class="block lead" id="workspace">
+  <h1 class="intro">Log hybrid analog racks once, recall them months later.</h1>
+  <p class="sub-intro">Dial in your outboard gear in the browser, save a plain <code>.recall.json</code> file inside your DAW session folder, diff Mix Rev 1 against Rev 2, and print clean white-paper 19-inch rack SVG/PDF recall sheets. Zero logins, zero servers, zero lock-in.</p>
+
+  <div class="workspace-tabs" role="tablist" aria-label="Recall Studio Views">
+    <div class="tab-group">
+      <button type="button" class="tab-btn" role="tab" id="tab-rack" aria-selected="true" aria-controls="panel-rack">Rack Builder</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-diff" aria-selected="false" aria-controls="panel-diff">Revision Diff</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-print" aria-selected="false" aria-controls="panel-print">Print Sheet Preview</button>
+    </div>
+    <div id="status-toast" class="status-toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- PANEL 1: RACK BUILDER -->
+  <div id="panel-rack" role="tabpanel" aria-labelledby="tab-rack">
+    <div class="toolbar-panel">
+      <div class="toolbar-row">
+        <span class="toolbar-label">Presets</span>
+        <button type="button" class="btn" id="btn-preset-mixbus">Load Hybrid Mix Bus (SSL Fusion + G-Bus + TEAC 3440)</button>
+        <button type="button" class="btn" id="btn-preset-tracking">Load Tracking Chain (1176 + LA-2A + Pultec + API 550A)</button>
+        <button type="button" class="btn" id="btn-blank-rack">New Blank Rack</button>
+      </div>
+      <div class="toolbar-row">
+        <span class="toolbar-label">Add Unit</span>
+        <select id="select-hardware" class="select" aria-label="Select hardware unit to add"></select>
+        <button type="button" class="btn btn-primary" id="btn-add-unit">+ Add to Rack</button>
+        <span class="toolbar-spacer"></span>
+        <input type="file" id="input-import-json" accept=".json,.recall.json,application/json" hidden>
+        <button type="button" class="btn" id="btn-import-json">Import .recall.json</button>
+        <button type="button" class="btn" id="btn-save-json">Save .recall.json</button>
+        <button type="button" class="btn" id="btn-export-svg">Export .svg</button>
+        <button type="button" class="btn btn-primary" id="btn-print-pdf">Print / Save PDF</button>
+        <button type="button" class="btn" id="btn-copy-md">Copy Markdown</button>
+      </div>
+    </div>
+
+    <section class="session-grid" aria-label="Session metadata">
+      <div class="field">
+        <label for="meta-project">Project / Album</label>
+        <input id="meta-project" class="input" type="text" data-session-field="project" placeholder="Album title">
+      </div>
+      <div class="field">
+        <label for="meta-song">Song</label>
+        <input id="meta-song" class="input" type="text" data-session-field="song" placeholder="Track name">
+      </div>
+      <div class="field">
+        <label for="meta-artist">Artist</label>
+        <input id="meta-artist" class="input" type="text" data-session-field="artist" placeholder="Band / Artist">
+      </div>
+      <div class="field">
+        <label for="meta-revision">Revision</label>
+        <input id="meta-revision" class="input" type="text" data-session-field="revision" placeholder="Mix Rev 1">
+      </div>
+      <div class="field">
+        <label for="meta-engineer">Engineer</label>
+        <input id="meta-engineer" class="input" type="text" data-session-field="engineer" placeholder="Engineer name">
+      </div>
+      <div class="field">
+        <label for="meta-studio">Studio / Room</label>
+        <input id="meta-studio" class="input" type="text" data-session-field="studio" placeholder="Mix Room A">
+      </div>
+      <div class="field">
+        <label for="meta-date">Date</label>
+        <input id="meta-date" class="input" type="date" data-session-field="date">
+      </div>
+      <div class="field">
+        <label for="meta-rate">Sample Rate / Bit</label>
+        <input id="meta-rate" class="input" type="text" data-session-field="sampleRate" placeholder="48 kHz / 24-bit">
+      </div>
+      <div class="field">
+        <label for="meta-bpm">BPM</label>
+        <input id="meta-bpm" class="input" type="text" data-session-field="bpm" placeholder="124">
+      </div>
+      <div class="field field-wide">
+        <label for="meta-chain">Signal Chain &amp; Patchbay Overview</label>
+        <input id="meta-chain" class="input" type="text" data-session-field="signalChainNotes" placeholder="DAW Out 1-2 -> SSL Fusion -> SSL G-Bus -> TEAC 3440 -> ADC In 1-2">
+      </div>
+    </section>
+
+    <div class="hint-strip">
+      <strong>Knob controls:</strong> Drag up/down to turn &middot; Hold <code>Shift</code> for fine-adjust &middot; Scroll wheel over dial to nudge &middot; Double-click dial to reset &middot; Click any value box to type exact numbers &middot; Everything saves locally in your browser only.
+    </div>
+
+    <div id="rack-stack" class="rack-stack" aria-live="polite"></div>
+  </div>
+
+  <!-- PANEL 2: REVISION DIFF -->
+  <div id="panel-diff" role="tabpanel" aria-labelledby="tab-diff" hidden>
+    <div class="toolbar-panel">
+      <div class="toolbar-row">
+        <span class="toolbar-label">Compare Snapshots</span>
+        <button type="button" class="btn btn-primary" id="btn-diff-demo">Load Demo Diff (Mix Rev 1 vs Rev 2)</button>
+        <button type="button" class="btn" id="btn-diff-copy-md">Copy Change List (Markdown)</button>
+        <button type="button" class="btn" id="btn-diff-copy-txt">Copy Change List (Plain Text)</button>
+      </div>
+    </div>
+
+    <div class="diff-loaders">
+      <div class="diff-drop-card" id="drop-diff-before">
+        <div class="diff-drop-title">Snapshot A (Before / Rev 1)</div>
+        <div class="small muted" id="diff-before-meta">No snapshot loaded yet. Drop a .recall.json file here.</div>
+        <div class="toolbar-row">
+          <input type="file" id="input-diff-before" accept=".json,.recall.json,application/json" hidden>
+          <button type="button" class="btn btn-sm" id="btn-diff-load-before">Choose .recall.json</button>
+          <button type="button" class="btn btn-sm" id="btn-diff-use-current-before">Use Current Rack</button>
+        </div>
+      </div>
+
+      <div class="diff-drop-card" id="drop-diff-after">
+        <div class="diff-drop-title">Snapshot B (After / Rev 2)</div>
+        <div class="small muted" id="diff-after-meta">No snapshot loaded yet. Drop a .recall.json file here.</div>
+        <div class="toolbar-row">
+          <input type="file" id="input-diff-after" accept=".json,.recall.json,application/json" hidden>
+          <button type="button" class="btn btn-sm" id="btn-diff-load-after">Choose .recall.json</button>
+          <button type="button" class="btn btn-sm" id="btn-diff-use-current-after">Use Current Rack</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="diff-results"></div>
+  </div>
+
+  <!-- PANEL 3: PRINT SHEET PREVIEW -->
+  <div id="panel-print" role="tabpanel" aria-labelledby="tab-print" hidden>
+    <div class="toolbar-panel">
+      <div class="toolbar-row">
+        <span class="toolbar-label">Vector Output</span>
+        <button type="button" class="btn btn-primary" id="btn-preview-theme-print" aria-pressed="true">White Paper (Ink-Friendly)</button>
+        <button type="button" class="btn" id="btn-preview-theme-dark" aria-pressed="false">Dark Studio Screen</button>
+        <span class="toolbar-spacer"></span>
+        <button type="button" class="btn" id="btn-preview-download-svg">Download .svg</button>
+        <button type="button" class="btn btn-primary" id="btn-preview-print">Print / Save PDF</button>
+      </div>
+    </div>
+    <div class="svg-preview-frame" id="svg-preview-mount"></div>
+  </div>
+</section>
+
+<!-- GUIDE 01 -->
+<section class="block prose" id="guide-hybrid">
+  <h2 class="label-h">guide 01</h2>
+  <h2>Hybrid analog recall without phone photos</h2>
+  <p>Printing mixes through analog compressors, equalizers, and tape gives a record depth and glue, until a band asks for a 1 dB vocal lift three weeks later. Phone photos look fast at midnight, yet they fail on recall day: lens angle shifts where a pointer appears to sit, overhead lights wash out black faceplates, and photos get scattered across camera rolls away from the DAW project.</p>
+  <p>Saving a plain <code>.recall.json</code> file inside your song folder keeps your hardware state next to your DAW project and audio files. Because it is ordinary structured JSON with an open MIT schema, you can read it ten years from now in any text editor without relying on a paid subscription app.</p>
+  <ul class="dash">
+    <li><strong>Save one file per print pass:</strong> Name snapshots <code>SongName_MixRev1.recall.json</code> and <code>SongName_MixRev2.recall.json</code> right inside the DAW session folder.</li>
+    <li><strong>Log meter behavior, not just knob angles:</strong> Two rooms hit a compressor at slightly different converter levels. Writing down <code>2-3 dB GR on chorus snare</code> or <code>VU +2 dB on 15 ips SM911</code> lets you verify your recall by ear and meter immediately.</li>
+    <li><strong>Record patchbay and calibration notes:</strong> Note insert numbers, balanced trim, and tape fluxivity so you do not guess which return pair fed the unit.</li>
+    <li><strong>Print a white-paper binder sheet for live tracking:</strong> Keep a crisp A4 or Letter PDF in your session folder or on the console bridge when setting up drums, bass, and vocals for overdub days.</li>
+  </ul>
+</section>
+
+<!-- GUIDE 02 -->
+<section class="block prose" id="guide-clock">
+  <h2 class="label-h">guide 02</h2>
+  <h2>Clock-face logging vs. stepped dB recall</h2>
+  <p>Studio outboard hardware splits into two kinds of rotary controls, and mixing them up causes slow recalls. Recall Sheet Studio handles both natively so every number matches the physical front panel.</p>
+  <ul class="dash">
+    <li><strong>Continuous potentiometers (clock-face + panel scale):</strong> Classic units such as an 1176, LA-2A, Pultec EQP-1A, or TEAC 3440 input/output trims use smooth unstepped pots across a 270-degree arc (<code>-135 deg</code> at <code>7:30</code>, straight up at <code>12:00</code>, and <code>+135 deg</code> at <code>4:30</code>). Logging both the panel scale number and the clock position (for example <code>3.5 (10:30)</code>) makes resetting a dial fast and unambiguous.</li>
+    <li><strong>Detented stepped switches (exact values):</strong> Mastering and bus units like an SSL G-Bus compressor (Attack <code>0.1 / 0.3 / 1 / 3 / 10 / 30 ms</code>, Release <code>0.1 / 0.3 / 0.6 / 1.2 / Auto</code>, Ratio <code>2:1 / 4:1 / 10:1</code>) and an API 550A (<code>+/-12 dB</code> stepped gain and fixed frequencies) lock directly into physical detents. Every switch logs its exact label rather than an approximate angle.</li>
+    <li><strong>Fast revision diffs:</strong> When you move three knobs between Mix Rev 1 and Mix Rev 2, dropping both snapshots into the <strong>Revision Diff</strong> tab prints only the delta (for example <code>Drive: 3.5 -&gt; 4.5 (+1.0)</code> and <code>Attack: 10 ms -&gt; 30 ms</code>) so you touch only the controls that actually changed.</li>
+  </ul>
+</section>
+
+<!-- HARDWARE LIBRARY & COMMUNITY PRS -->
+<section class="block prose" id="hardware-library">
+  <h2 class="label-h">hardware library</h2>
+  <h2>Built-in studio faceplates &amp; community GitHub PRs</h2>
+  <p>Eight studio hardware templates ship out of the box, built as clean geometric monochrome definitions with zero trademarked artwork. Every faceplate is a single declarative JSON file inside <code>packages/core/src/library/</code>.</p>
+
+  <div class="lib-table-wrap">
+    <table class="lib-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Unit</th>
+          <th>Format</th>
+          <th>Controls Included</th>
+        </tr>
+      </thead>
+      <tbody id="library-table-body"></tbody>
+    </table>
+  </div>
+
+  <h3>Contribute your hardware faceplate via GitHub PR</h3>
+  <p>Use an outboard compressor, EQ, preamp, or tape machine that is not listed yet? Log it immediately with the <strong>Custom 1U / 500-Series Unit</strong> template (and rename its controls inline), or add it permanently to the open library in under 10 minutes:</p>
+  <ul class="dash">
+    <li>Copy <code>packages/core/src/library/custom-rack-1u.json</code> to <code>&lt;your-unit-slug&gt;.json</code>.</li>
+    <li>Define sections, knobs (<code>min</code>, <code>max</code>, <code>step</code>, <code>default</code>), stepped switches (<code>options</code>), and toggles (<code>states</code>).</li>
+    <li>Run <code>npm run build:library &amp;&amp; npm test</code> to validate geometry, schema compliance, and SVG output automatically.</li>
+    <li>Open a pull request on <a href="https://github.com/Tapetown-Audio/recall-sheet/blob/main/CONTRIBUTING_GEAR.md" target="_blank" rel="noopener">GitHub (CONTRIBUTING_GEAR.md)</a>.</li>
+  </ul>
+</section>
+
+<!-- FAQ -->
+<section class="block prose" id="faq">
+  <h2 class="label-h">questions</h2>
+  <h2>Frequently asked questions</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">Is my session recall data uploaded to a server?</h3>
+      <p class="faq-a">No. Recall Sheet Studio runs 100% locally inside your browser. Your <code>.recall.json</code> files, printable SVGs, and session notes stay on your computer. No accounts, cookies, or analytics scripts are loaded.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Why use .recall.json instead of phone photos of my rack?</h3>
+      <p class="faq-a">Phone photos distort knob angles through lens parallax, hide switch states under rack shadows, and get separated from your DAW session. A plain <code>.recall.json</code> file stays inside your project folder, records exact numeric and clock-face values alongside VU/GR meter readings, and supports instant revision diffs.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">How do clock-face logging and stepped dB logging work together?</h3>
+      <p class="faq-a">Continuous knobs log both their panel value and their 270-degree clock-face position (<code>-135 deg</code> at <code>7:30</code> through <code>12:00</code> to <code>+135 deg</code> at <code>4:30</code>). Stepped rotary switches lock directly to authentic frequencies, ratios, and time constants.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">How does Revision Diff work between Mix Rev 1 and Mix Rev 2?</h3>
+      <p class="faq-a">Drop or select your Rev 1 and Rev 2 <code>.recall.json</code> files in the Revision Diff tab (or click Use Current Rack). The engine outputs a structured Hardware Change List showing added or removed units, changed bypass or meter notes, and every moved knob with exact numeric deltas.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Can I log unlisted outboard gear right now?</h3>
+      <p class="faq-a">Yes. Add the Custom 1U / 500-Series Unit, click Customize Labels on the unit header to rename its knobs and mode options inline, and save your <code>.recall.json</code> file. Your custom layout travels inside the file automatically.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Can I print clean recall sheets without burning dark ink?</h3>
+      <p class="faq-a">Yes. Click Print / Save PDF or Export .svg to generate a crisp black-on-white 19-inch rack vector diagram designed for A4 and Letter studio binders.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTING BOX -->
+<section class="block" aria-label="Tapetown Studio mixing and mastering">
+  <div class="routing-box">
+    <p class="routing-lead">Built from daily hybrid analog sessions at Tapetown Studio. Looking for hybrid mixing or mastering on your next record?</p>
+    <div class="routing-grid">
+      <div class="routing-card">
+        <div class="routing-name">Rasmus Bredvig</div>
+        <div class="routing-role">Producer and mixing engineer</div>
+        <p class="small muted">Hybrid analog mixing and live-in-one-room recording for indie rock, post-punk, shoegaze, alternative, and live albums. Every project is quoted individually in DKK, EUR, or USD after hearing a rough mix.</p>
+        <div class="routing-links">
+          <a href="https://www.tapetownstudio.com/rasmus-bredvig">Profile</a>
+          <a href="https://www.tapetownstudio.com/online-mixing">Online mixing</a>
+          <a href="https://www.tapetownstudio.com/live-recording-mixing">Live album mixing</a>
+        </div>
+      </div>
+      <div class="routing-card">
+        <div class="routing-name">Gustav Scheel &amp; Mastering</div>
+        <div class="routing-role">Mixing and mastering engineer</div>
+        <p class="small muted">Hybrid mixing for indie folk, Americana, and indie pop, plus dynamic mastering for streaming, vinyl, and cassette: in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering.</p>
+        <div class="routing-links">
+          <a href="https://www.tapetownstudio.com/gustav-scheel">Profile</a>
+          <a href="https://www.tapetownstudio.com/online-mastering">Online mastering</a>
+          <a href="https://www.tapetownstudio.com/folk-country-mixing">Folk &amp; Americana</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-links">
+    <a href="https://www.tapetownstudio.com/">Tapetown Studio</a>
+    <a href="https://www.tapetownstudio.com/online-mixing">Online mixing</a>
+    <a href="https://www.tapetownstudio.com/online-mastering">Online mastering</a>
+    <a href="https://prep.tapetownstudio.com/">Pre-Flight Checker</a>
+    <a href="https://sessions.tapetownstudio.com/">Sessions</a>
+    <a href="https://indielabels.tapetownstudio.com/">Indie Label Directory</a>
+    <a href="https://vinylpressing.tapetownstudio.com/">Vinyl Pressing Directory</a>
+    <a href="https://cassetteduplication.tapetownstudio.com/">Cassette Duplication Directory</a>
+    <a href="https://thereserve.dk/">The Reserve (2027)</a>
+    <a href="https://github.com/Tapetown-Audio/recall-sheet" target="_blank" rel="noopener">MIT Source (GitHub)</a>
+  </div>
+  <p>Made by <a href="https://www.tapetownstudio.com/">Tapetown Studio</a>: mix studio in central Aarhus (open and operating), recording studio on Djursland, and building <a href="https://thereserve.dk/">The Reserve</a> at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus, under 10 minutes from Aarhus Airport), opening in 2027.</p>
+</footer>
+
+</div>
+</div>
+
+<!-- Print-only crisp white-paper SVG container -->
+<div id="print-sheet-mount" aria-hidden="true"></div>
+</body>
+</html>

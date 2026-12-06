@@ -1,0 +1,117 @@
+{
+  "id": "1176-fet",
+  "name": "1176 Style FET Limiting Amplifier",
+  "shortName": "1176 FET",
+  "category": "Compressor",
+  "format": "19-inch",
+  "rackUnits": 2,
+  "width": 1000,
+  "height": 210,
+  "description": "Fast FET limiting amplifier with continuous Input/Output, 1-7 Attack/Release (7 fastest), 4/8/12/20/All-Buttons-In ratio, and GR/+4/+8 meter.",
+  "sections": [
+    { "id": "gain", "label": "INPUT / OUTPUT", "x": 42, "width": 310 },
+    { "id": "timing", "label": "ATTACK / RELEASE (1 SLOW - 7 FAST)", "x": 360, "width": 266 },
+    { "id": "ratio_meter", "label": "RATIO & METER", "x": 634, "width": 324 }
+  ],
+  "controls": [
+    {
+      "id": "input",
+      "label": "Input",
+      "type": "knob",
+      "section": "gain",
+      "x": 122,
+      "y": 112,
+      "size": "lg",
+      "min": 0,
+      "max": 48,
+      "step": 1,
+      "default": 24,
+      "displayMode": "both"
+    },
+    {
+      "id": "output",
+      "label": "Output",
+      "type": "knob",
+      "section": "gain",
+      "x": 272,
+      "y": 112,
+      "size": "lg",
+      "min": 0,
+      "max": 48,
+      "step": 1,
+      "default": 24,
+      "displayMode": "both"
+    },
+    {
+      "id": "attack",
+      "label": "Attack",
+      "type": "knob",
+      "section": "timing",
+      "x": 430,
+      "y": 112,
+      "size": "md",
+      "min": 1,
+      "max": 7,
+      "step": 0.5,
+      "default": 3,
+      "displayMode": "both"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "type": "knob",
+      "section": "timing",
+      "x": 556,
+      "y": 112,
+      "size": "md",
+      "min": 1,
+      "max": 7,
+      "step": 0.5,
+      "default": 5,
+      "displayMode": "both"
+    },
+    {
+      "id": "ratio",
+      "label": "Ratio",
+      "type": "switch",
+      "section": "ratio_meter",
+      "x": 706,
+      "y": 112,
+      "size": "md",
+      "options": [
+        { "value": "4", "label": "4:1" },
+        { "value": "8", "label": "8:1" },
+        { "value": "12", "label": "12:1" },
+        { "value": "20", "label": "20:1" },
+        { "value": "ALL", "label": "ALL" }
+      ],
+      "default": "4"
+    },
+    {
+      "id": "meter",
+      "label": "Meter",
+      "type": "switch",
+      "section": "ratio_meter",
+      "x": 820,
+      "y": 112,
+      "size": "sm",
+      "options": [
+        { "value": "GR", "label": "GR" },
+        { "value": "+4", "label": "+4" },
+        { "value": "+8", "label": "+8" }
+      ],
+      "default": "GR"
+    },
+    {
+      "id": "comp_in",
+      "label": "Comp In",
+      "type": "toggle",
+      "section": "ratio_meter",
+      "x": 912,
+      "y": 112,
+      "states": ["OUT", "IN"],
+      "default": "IN",
+      "style": "pushbutton"
+    }
+  ]
+}

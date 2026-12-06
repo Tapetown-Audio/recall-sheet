@@ -1,0 +1,134 @@
+{
+  "id": "fet-1176",
+  "name": "1176-Style FET Limiting Amplifier",
+  "shortName": "1176 FET",
+  "category": "Compressor",
+  "format": "19-inch",
+  "rackUnits": 2,
+  "width": 1000,
+  "height": 290,
+  "description": "Classic 2U fast FET limiting amplifier with Input/Output drive pots, 1-to-7 slow-to-fast Attack and Release, Ratio bank (including All-Buttons slam), and VU meter selector.",
+  "sections": [
+    { "id": "gain", "label": "INPUT & OUTPUT", "x": 54, "width": 310 },
+    { "id": "timing", "label": "ATTACK & RELEASE (1 SLOW - 7 FAST)", "x": 372, "width": 292 },
+    { "id": "buttons", "label": "RATIO & METER", "x": 672, "width": 276 }
+  ],
+  "controls": [
+    {
+      "id": "input",
+      "label": "Input",
+      "section": "gain",
+      "type": "knob",
+      "x": 134,
+      "y": 152,
+      "size": "lg",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 5,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 2.5, "label": "2.5" },
+        { "value": 5, "label": "5" },
+        { "value": 7.5, "label": "7.5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "output",
+      "label": "Output",
+      "section": "gain",
+      "type": "knob",
+      "x": 284,
+      "y": 152,
+      "size": "lg",
+      "min": 0,
+      "max": 10,
+      "step": 0.25,
+      "default": 5,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 2.5, "label": "2.5" },
+        { "value": 5, "label": "5" },
+        { "value": 7.5, "label": "7.5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "attack",
+      "label": "Attack",
+      "section": "timing",
+      "type": "knob",
+      "x": 448,
+      "y": 146,
+      "size": "md",
+      "min": 1,
+      "max": 7,
+      "step": 0.5,
+      "default": 3,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 1, "label": "1" },
+        { "value": 3, "label": "3" },
+        { "value": 5, "label": "5" },
+        { "value": 7, "label": "7" }
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "section": "timing",
+      "type": "knob",
+      "x": 588,
+      "y": 146,
+      "size": "md",
+      "min": 1,
+      "max": 7,
+      "step": 0.5,
+      "default": 7,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 1, "label": "1" },
+        { "value": 3, "label": "3" },
+        { "value": 5, "label": "5" },
+        { "value": 7, "label": "7" }
+      ]
+    },
+    {
+      "id": "attack_bypass",
+      "label": "GR Circuit",
+      "section": "timing",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 518,
+      "y": 244,
+      "states": ["OFF", "IN"],
+      "activeState": "IN",
+      "default": "IN"
+    },
+    {
+      "id": "ratio",
+      "label": "Ratio",
+      "section": "buttons",
+      "type": "switch",
+      "x": 744,
+      "y": 148,
+      "size": "md",
+      "options": ["4:1", "8:1", "12:1", "20:1", "ALL"],
+      "default": "4:1"
+    },
+    {
+      "id": "meter",
+      "label": "Meter",
+      "section": "buttons",
+      "type": "switch",
+      "x": 876,
+      "y": 148,
+      "size": "md",
+      "options": ["GR", "+4 dBu", "+8 dBu", "OFF"],
+      "default": "GR"
+    }
+  ]
+}

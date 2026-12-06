@@ -1,0 +1,343 @@
+{
+  "id": "ssl-fusion",
+  "name": "SSL Fusion-Style Stereo Analog Processor",
+  "shortName": "SSL Fusion",
+  "category": "Stereo Bus Processor",
+  "format": "19-inch",
+  "rackUnits": 2,
+  "width": 1000,
+  "height": 310,
+  "description": "Two-unit stereo analog bus coloration processor with Input Trim, HPF, Vintage Drive, Violet 2-band shelving EQ, HF Compressor, Stereo Image, and Output Transformer.",
+  "sections": [
+    { "id": "input", "label": "INPUT", "x": 54, "width": 118 },
+    { "id": "drive", "label": "VINTAGE DRIVE", "x": 178, "width": 152 },
+    { "id": "violet", "label": "VIOLET EQ", "x": 336, "width": 196 },
+    { "id": "hfc", "label": "HF COMPRESSOR", "x": 538, "width": 144 },
+    { "id": "image", "label": "STEREO IMAGE", "x": 688, "width": 140 },
+    { "id": "output", "label": "OUTPUT / XFORM", "x": 834, "width": 114 }
+  ],
+  "controls": [
+    {
+      "id": "input_trim",
+      "label": "Input Trim",
+      "section": "input",
+      "type": "knob",
+      "x": 113,
+      "y": 112,
+      "size": "md",
+      "min": -12,
+      "max": 12,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -12, "label": "-12" },
+        { "value": -6, "label": "-6" },
+        { "value": 0, "label": "0" },
+        { "value": 6, "label": "+6" },
+        { "value": 12, "label": "+12" }
+      ]
+    },
+    {
+      "id": "hpf_freq",
+      "label": "HPF",
+      "section": "input",
+      "type": "switch",
+      "x": 113,
+      "y": 236,
+      "size": "sm",
+      "options": ["OFF", "30 Hz", "40 Hz", "50 Hz"],
+      "default": "OFF"
+    },
+    {
+      "id": "drive_in",
+      "label": "Drive In",
+      "section": "drive",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 254,
+      "y": 258,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "IN"
+    },
+    {
+      "id": "drive",
+      "label": "Drive",
+      "section": "drive",
+      "type": "knob",
+      "x": 218,
+      "y": 130,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 3.5,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "density",
+      "label": "Density",
+      "section": "drive",
+      "type": "knob",
+      "x": 292,
+      "y": 130,
+      "size": "md",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 4,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 5, "label": "5" },
+        { "value": 10, "label": "10" }
+      ]
+    },
+    {
+      "id": "lf_gain",
+      "label": "Violet LF",
+      "section": "violet",
+      "type": "knob",
+      "x": 388,
+      "y": 112,
+      "size": "md",
+      "min": -9,
+      "max": 9,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -9, "label": "-9" },
+        { "value": 0, "label": "0" },
+        { "value": 9, "label": "+9" }
+      ]
+    },
+    {
+      "id": "hf_gain",
+      "label": "Violet HF",
+      "section": "violet",
+      "type": "knob",
+      "x": 480,
+      "y": 112,
+      "size": "md",
+      "min": -9,
+      "max": 9,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -9, "label": "-9" },
+        { "value": 0, "label": "0" },
+        { "value": 9, "label": "+9" }
+      ]
+    },
+    {
+      "id": "lf_freq",
+      "label": "LF Freq",
+      "section": "violet",
+      "type": "switch",
+      "x": 388,
+      "y": 218,
+      "size": "sm",
+      "options": ["30 Hz", "50 Hz", "70 Hz", "90 Hz"],
+      "default": "50 Hz"
+    },
+    {
+      "id": "hf_freq",
+      "label": "HF Freq",
+      "section": "violet",
+      "type": "switch",
+      "x": 480,
+      "y": 218,
+      "size": "sm",
+      "options": ["8 kHz", "12 kHz", "16 kHz", "20 kHz"],
+      "default": "16 kHz"
+    },
+    {
+      "id": "violet_in",
+      "label": "EQ In",
+      "section": "violet",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 434,
+      "y": 276,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "IN"
+    },
+    {
+      "id": "hfc_threshold",
+      "label": "HF Thresh",
+      "section": "hfc",
+      "type": "knob",
+      "x": 576,
+      "y": 130,
+      "size": "md",
+      "min": -12,
+      "max": 12,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -12, "label": "-12" },
+        { "value": 0, "label": "0" },
+        { "value": 12, "label": "+12" }
+      ]
+    },
+    {
+      "id": "hfc_xover",
+      "label": "HF X-Over",
+      "section": "hfc",
+      "type": "knob",
+      "x": 646,
+      "y": 130,
+      "size": "md",
+      "min": 3,
+      "max": 20,
+      "step": 0.5,
+      "default": 10,
+      "unit": "kHz",
+      "displayMode": "value",
+      "ticks": [
+        { "value": 3, "label": "3k" },
+        { "value": 10, "label": "10k" },
+        { "value": 20, "label": "20k" }
+      ]
+    },
+    {
+      "id": "hfc_in",
+      "label": "HF Comp",
+      "section": "hfc",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 610,
+      "y": 258,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "OUT"
+    },
+    {
+      "id": "width",
+      "label": "Width",
+      "section": "image",
+      "type": "knob",
+      "x": 724,
+      "y": 130,
+      "size": "md",
+      "min": -6,
+      "max": 6,
+      "step": 0.5,
+      "default": 0,
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -6, "label": "-6" },
+        { "value": 0, "label": "0" },
+        { "value": 6, "label": "+6" }
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "section": "image",
+      "type": "knob",
+      "x": 794,
+      "y": 130,
+      "size": "md",
+      "min": -6,
+      "max": 6,
+      "step": 0.5,
+      "default": 0,
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -6, "label": "-6" },
+        { "value": 0, "label": "0" },
+        { "value": 6, "label": "+6" }
+      ]
+    },
+    {
+      "id": "image_in",
+      "label": "Image In",
+      "section": "image",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 758,
+      "y": 258,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "OUT"
+    },
+    {
+      "id": "output_trim",
+      "label": "Output",
+      "section": "output",
+      "type": "knob",
+      "x": 891,
+      "y": 112,
+      "size": "md",
+      "min": -12,
+      "max": 12,
+      "step": 0.5,
+      "default": 0,
+      "unit": "dB",
+      "bipolar": true,
+      "displayMode": "both",
+      "ticks": [
+        { "value": -12, "label": "-12" },
+        { "value": 0, "label": "0" },
+        { "value": 12, "label": "+12" }
+      ]
+    },
+    {
+      "id": "transformer_in",
+      "label": "Xform",
+      "section": "output",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 864,
+      "y": 224,
+      "states": ["OUT", "IN"],
+      "activeState": "IN",
+      "default": "IN"
+    },
+    {
+      "id": "insert_pre_eq",
+      "label": "Insert",
+      "section": "output",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 918,
+      "y": 224,
+      "states": ["POST", "PRE"],
+      "activeState": "PRE",
+      "default": "POST"
+    },
+    {
+      "id": "bypass",
+      "label": "Master",
+      "section": "output",
+      "type": "toggle",
+      "style": "pushbutton",
+      "x": 891,
+      "y": 274,
+      "states": ["ACTIVE", "BYPASS"],
+      "activeState": "ACTIVE",
+      "default": "ACTIVE"
+    }
+  ]
+}

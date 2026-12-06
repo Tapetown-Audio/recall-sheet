@@ -1,0 +1,13 @@
+{
+  "name": "recall-sheet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analog Recall Sheet Studio (recall.tapetownstudio.com) and zero-dependency @tapetown-audio/recall-sheet library.",
+  "type": "module",
+  "scripts": {
+    "build:library": "node packages/core/scripts/build-library.mjs",
+    "build": "node site/build.mjs",
+    "test": "node --test packages/core/test/recall-sheet.test.js",
+    "dev": "node site/build.mjs && python3 -m http.server 8788 --directory site/public"
+  }
+}

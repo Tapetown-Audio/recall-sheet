@@ -1,0 +1,115 @@
+{
+  "id": "opto-la2a",
+  "name": "LA-2A-Style Optical Leveling Amplifier",
+  "shortName": "LA-2A Opto",
+  "category": "Compressor",
+  "format": "19-inch",
+  "rackUnits": 3,
+  "width": 1000,
+  "height": 310,
+  "description": "Classic 3U tube optical leveling amplifier with Limit/Compress toggle, Gain and Peak Reduction dials (0-100), VU meter mode switch, and rear HF Emphasis trim.",
+  "sections": [
+    { "id": "mode_sec", "label": "MODE & GAIN", "x": 54, "width": 292 },
+    { "id": "reduction_sec", "label": "PEAK REDUCTION", "x": 354, "width": 288 },
+    { "id": "meter_sec", "label": "METER & SIDECHAIN", "x": 650, "width": 298 }
+  ],
+  "controls": [
+    {
+      "id": "mode",
+      "label": "Mode",
+      "section": "mode_sec",
+      "type": "toggle",
+      "style": "toggle",
+      "x": 116,
+      "y": 156,
+      "states": ["COMPRESS", "LIMIT"],
+      "activeState": "LIMIT",
+      "default": "COMPRESS"
+    },
+    {
+      "id": "gain",
+      "label": "Gain",
+      "section": "mode_sec",
+      "type": "knob",
+      "x": 254,
+      "y": 156,
+      "size": "lg",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 20, "label": "20" },
+        { "value": 40, "label": "40" },
+        { "value": 60, "label": "60" },
+        { "value": 80, "label": "80" },
+        { "value": 100, "label": "100" }
+      ]
+    },
+    {
+      "id": "peak_reduction",
+      "label": "Peak Reduction",
+      "section": "reduction_sec",
+      "type": "knob",
+      "x": 498,
+      "y": 156,
+      "size": "lg",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 45,
+      "displayMode": "both",
+      "ticks": [
+        { "value": 0, "label": "0" },
+        { "value": 20, "label": "20" },
+        { "value": 40, "label": "40" },
+        { "value": 60, "label": "60" },
+        { "value": 80, "label": "80" },
+        { "value": 100, "label": "100" }
+      ]
+    },
+    {
+      "id": "meter_select",
+      "label": "Meter",
+      "section": "meter_sec",
+      "type": "switch",
+      "x": 726,
+      "y": 148,
+      "size": "md",
+      "options": ["+10 dB", "GR", "+4 dB"],
+      "default": "GR"
+    },
+    {
+      "id": "emphasis",
+      "label": "HF Emphasis",
+      "section": "meter_sec",
+      "type": "knob",
+      "x": 866,
+      "y": 148,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 10,
+      "displayMode": "value",
+      "ticks": [
+        { "value": 0, "label": "HF" },
+        { "value": 10, "label": "FLAT" }
+      ]
+    },
+    {
+      "id": "power",
+      "label": "Power",
+      "section": "meter_sec",
+      "type": "toggle",
+      "style": "toggle",
+      "x": 866,
+      "y": 258,
+      "states": ["OFF", "ON"],
+      "activeState": "ON",
+      "default": "ON"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "la-2a-opto",
+  "name": "LA-2A Style Optical Leveling Amplifier",
+  "shortName": "LA-2A Opto",
+  "category": "Compressor",
+  "format": "19-inch",
+  "rackUnits": 3,
+  "width": 1000,
+  "height": 220,
+  "description": "Tube optical leveling amplifier with Limit/Compress switch, Gain, Peak Reduction, Meter selector, and rear Emphasis trim.",
+  "sections": [
+    { "id": "mode", "label": "MODE", "x": 42, "width": 150 },
+    { "id": "levels", "label": "GAIN & PEAK REDUCTION", "x": 200, "width": 410 },
+    { "id": "meter_trim", "label": "METER & EMPHASIS", "x": 618, "width": 340 }
+  ],
+  "controls": [
+    {
+      "id": "limit_compress",
+      "label": "Mode",
+      "type": "toggle",
+      "section": "mode",
+      "x": 117,
+      "y": 114,
+      "states": ["COMP", "LIMIT"],
+      "default": "COMP",
+      "style": "toggle"
+    },
+    {
+      "id": "gain",
+      "label": "Gain",
+      "type": "knob",
+      "section": "levels",
+      "x": 304,
+      "y": 114,
+      "size": "lg",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40,
+      "displayMode": "both"
+    },
+    {
+      "id": "peak_reduction",
+      "label": "Peak Red.",
+      "type": "knob",
+      "section": "levels",
+      "x": 506,
+      "y": 114,
+      "size": "lg",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 35,
+      "displayMode": "both"
+    },
+    {
+      "id": "meter",
+      "label": "Meter",
+      "type": "switch",
+      "section": "meter_trim",
+      "x": 698,
+      "y": 114,
+      "size": "md",
+      "options": [
+        { "value": "+10", "label": "+10" },
+        { "value": "GR", "label": "GR" },
+        { "value": "+4", "label": "+4" }
+      ],
+      "default": "GR"
+    },
+    {
+      "id": "emphasis",
+      "label": "Emphasis",
+      "type": "knob",
+      "section": "meter_trim",
+      "x": 810,
+      "y": 114,
+      "size": "sm",
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "default": 10,
+      "displayMode": "both"
+    },
+    {
+      "id": "unit_in",
+      "label": "Unit In",
+      "type": "toggle",
+      "section": "meter_trim",
+      "x": 910,
+      "y": 114,
+      "states": ["OUT", "IN"],
+      "default": "IN",
+      "style": "toggle"
+    }
+  ]
+}
