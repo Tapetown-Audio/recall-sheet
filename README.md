@@ -1,5 +1,7 @@
 # recall-sheet (`@tapetown-audio/recall-sheet`)
 
+A recall sheet is a record of every knob and switch on your outboard gear, so you can set it back up when a mix needs a change weeks later. Use it at [recall.tapetownstudio.com](https://recall.tapetownstudio.com/).
+
 Open `.recall.json` format, studio hardware faceplate library, Mix Rev 1 vs. Rev 2 diff engine, and printable 19-inch rack vector SVG generator by [Tapetown Studio](https://www.tapetownstudio.com/).
 
 Live web app target: `https://recall.tapetownstudio.com/` (100% browser-local, zero accounts, zero uploads, zero tracking).

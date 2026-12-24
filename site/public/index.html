@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Analog Recall Sheet Studio (.recall.json &amp; Printable SVG/PDF) | Tapetown Studio</title>
-<meta name="description" content="Free browser-local analog outboard recall sheet builder. Log rotary knobs, stepped detents, switches, and tape notes as portable .recall.json files, diff mix revisions, and print crisp 19-inch rack SVG/PDF recall sheets.">
+<title>Recall Sheet Software for Outboard Gear and Tape Machines</title>
+<meta name="description" content="Free recall sheet software in the browser. Templates for 1176, LA-2A, Pultec, API 550A, SSL and a TEAC tape machine. Print the sheet, compare two mixes, save the file.">
 <link rel="canonical" href="https://recall.tapetownstudio.com/">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tapetown Studio">
-<meta property="og:title" content="Analog Recall Sheet Studio (.recall.json &amp; Printable SVG/PDF)">
-<meta property="og:description" content="Log analog compressors, EQs, and tape machines in your browser. Save .recall.json inside your DAW folder, diff Mix Rev 1 vs Rev 2, and print clean vector recall sheets.">
+<meta property="og:title" content="Recall Sheet Software for Outboard Gear and Tape Machines">
+<meta property="og:description" content="Free recall sheet software in the browser. Templates for 1176, LA-2A, Pultec, API 550A, SSL and a TEAC tape machine. Print the sheet, compare two mixes, save the file.">
 <meta property="og:url" content="https://recall.tapetownstudio.com/">
 <meta property="og:image" content="https://recall.tapetownstudio.com/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -19,8 +19,8 @@
 <meta property="og:image:alt" content="Recall Sheet Studio - Tapetown Studio free browser-local open-source audio tool">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://recall.tapetownstudio.com/og-card.png">
-<meta name="twitter:title" content="Analog Recall Sheet Studio | Tapetown Studio">
-<meta name="twitter:description" content="Open .recall.json analog outboard recall builder, revision diff engine, and printable 19-inch rack SVG/PDF sheets. Runs 100% locally in your browser.">
+<meta name="twitter:title" content="Recall Sheet Software for Outboard Gear and Tape Machines">
+<meta name="twitter:description" content="Free recall sheet software in the browser. Templates for 1176, LA-2A, Pultec, API 550A, SSL and a TEAC tape machine. Print the sheet, compare two mixes, save the file.">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +38,7 @@
         "TapeTown"
       ],
       "url": "https://www.tapetownstudio.com/",
-      "logo": "https://static.wixstatic.com/media/e386b1_4312bd4026a142abb2116891d058d692~mv2.png",
+      "logo": "https://recall.tapetownstudio.com/logo.png",
       "description": "Independent mixing, mastering, and live recording studio in Denmark with a mix studio in central Aarhus (open and operating), a recording studio on Djursland, and The Reserve at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus, under 10 minutes from Aarhus Airport), opening in 2027.",
       "foundingDate": "2011",
       "address": {
@@ -46,18 +46,6 @@
         "addressLocality": "Aarhus",
         "addressCountry": "DK"
       },
-      "knowsAbout": [
-        "Online mixing",
-        "Online mastering",
-        "Post-punk mixing",
-        "Shoegaze mixing",
-        "Indie rock mixing",
-        "Dream pop mixing",
-        "Slowcore mixing",
-        "Indie folk and Americana mixing",
-        "Live album recording and mixing",
-        "Analog and hybrid audio engineering"
-      ],
       "sameAs": [
         "https://www.youtube.com/@Tapetown",
         "https://www.instagram.com/_tapetown_/",
@@ -123,7 +111,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Free browser-local analog outboard recall sheet builder using the open .recall.json format. Build custom 19-inch racks, compare Mix Rev 1 vs Rev 2 hardware changes, and print clean vector SVG/PDF recall sheets with zero uploads.",
+      "description": "Free recall sheet software in the browser. Templates for 1176, LA-2A, Pultec, API 550A, SSL and a TEAC tape machine. Print the sheet, compare two mixes, save the file.",
       "featureList": [
         "Open .recall.json portable recall file format for DAW project folders",
         "8 built-in studio hardware faceplates (SSL Fusion, SSL G-Bus, TEAC 3440, 1176 FET, LA-2A Opto, Pultec EQP-1A, API 550A, Custom 1U)",
@@ -170,6 +158,9 @@
       ],
       "publisher": {
         "@id": "https://www.tapetownstudio.com/#organization"
+      },
+      "targetProduct": {
+        "@id": "https://recall.tapetownstudio.com/#app"
       }
     },
     {
@@ -181,7 +172,7 @@
           "name": "Is my session recall data uploaded to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Recall Sheet Studio runs 100% locally in your browser. Your .recall.json files, SVG exports, and session notes stay on your own computer. The site uses no accounts, cloud databases, tracking cookies, or analytics scripts."
+            "text": "No. Recall Sheet Studio runs 100% locally inside your browser. Your .recall.json files, printable SVGs, and session notes stay on your computer. No accounts, cookies, or analytics scripts are loaded."
           }
         },
         {
@@ -189,7 +180,7 @@
           "name": "Why use .recall.json instead of phone photos of my rack?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Phone photos suffer from camera parallax, glare on glossy knobs, and hidden switch positions, and they get buried in a camera roll months later. A plain .recall.json file lives right next to your DAW project file, records exact clock-face and stepped dB values plus VU/GR readings, and lets you diff Mix Rev 1 against Mix Rev 2 in seconds."
+            "text": "Phone photos distort knob angles through lens parallax, hide switch states under rack shadows, and get separated from your DAW session. A plain .recall.json file stays inside your project folder, records exact numeric and clock-face values alongside VU/GR meter readings, and supports instant revision diffs."
           }
         },
         {
@@ -197,7 +188,7 @@
           "name": "How do clock-face logging and stepped dB logging work together?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Continuous potentiometers on units like an 1176, LA-2A, Pultec, or tape deck trim knob are logged with both their panel number and their 270-degree clock-face position (-135 deg at 7:30 through 12:00 to +135 deg at 4:30). Detented controls like SSL G-Bus attack/release/ratio or API 550A frequencies lock straight to their exact stepped positions."
+            "text": "Continuous knobs log both their panel value and their 270-degree clock-face position (-135 deg at 7:30 through 12:00 to +135 deg at 4:30). Stepped rotary switches lock directly to authentic frequencies, ratios, and time constants."
           }
         },
         {
@@ -205,23 +196,23 @@
           "name": "How does Revision Diff work between Mix Rev 1 and Mix Rev 2?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Save a .recall.json snapshot when you print Mix Rev 1, then save a second snapshot after revision tweaks. Drop both files into the Revision Diff tab to get an exact Hardware Change List showing only the units added or removed and the specific knobs or switches that moved."
+            "text": "Drop or select your Rev 1 and Rev 2 .recall.json files in the Revision Diff tab (or click Use Current Rack). The engine outputs a structured Hardware Change List showing added or removed units, changed bypass or meter notes, and every moved knob with exact numeric deltas."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I log an outboard compressor or EQ that is not in the built-in library?",
+          "name": "Can I log unlisted outboard gear right now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Add the Custom 1U / 500-Series Unit template, click Customize Labels to rename its controls inline, and save your .recall.json file (your custom layout embeds right inside the file). You can also add a permanent faceplate for everyone by opening a small JSON pull request on GitHub."
+            "text": "Yes. Add the Custom 1U / 500-Series Unit, click Customize Labels on the unit header to rename its knobs and mode options inline, and save your .recall.json file. Your custom layout travels inside the file automatically."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I print clean recall sheets without wasting dark ink?",
+          "name": "Can I print clean recall sheets without burning dark ink?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Click Print / Save PDF or Export Printable .svg to generate a white-paper, high-contrast black-line 19-inch rack vector diagram formatted for A4 and Letter printers."
+            "text": "Yes. Click Print / Save PDF or Export .svg to generate a crisp black-on-white 19-inch rack vector diagram designed for A4 and Letter studio binders."
           }
         }
       ]
@@ -230,15 +221,15 @@
       "@type": "WebPage",
       "@id": "https://recall.tapetownstudio.com/#webpage",
       "url": "https://recall.tapetownstudio.com/",
-      "name": "Analog Recall Sheet Studio | Tapetown Studio",
-      "description": "Free browser-local analog outboard recall sheet builder using the open .recall.json format. Build custom 19-inch racks, compare Mix Rev 1 vs Rev 2 hardware changes, and print clean vector SVG/PDF recall sheets with zero uploads.",
+      "name": "Recall Sheet Software for Outboard Gear and Tape Machines",
+      "description": "Free recall sheet software in the browser. Templates for 1176, LA-2A, Pultec, API 550A, SSL and a TEAC tape machine. Print the sheet, compare two mixes, save the file.",
       "inLanguage": "en",
       "datePublished": "2026-12-06",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-24",
       "isPartOf": {
         "@type": "CollectionPage",
         "@id": "https://tools.tapetownstudio.com/#collection",
-        "name": "Tapetown Audio Free Open-Source Tools",
+        "name": "Free audio tools for recording, mixing and mastering",
         "url": "https://tools.tapetownstudio.com/"
       },
       "primaryImageOfPage": {
@@ -277,45 +268,6 @@
           "item": "https://recall.tapetownstudio.com/"
         }
       ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://recall.tapetownstudio.com/#howto",
-      "name": "How to document analog outboard settings and compare Mix Rev 1 vs. Rev 2",
-      "description": "Log hardware compressor, EQ, console, and tape settings in open .recall.json files, compare knob changes between revisions, and print crisp vector SVG/PDF recall sheets.",
-      "totalTime": "PT3M",
-      "tool": [
-        {
-          "@type": "HowToTool",
-          "name": "Analog Recall Sheet Studio (browser-local, zero uploads)"
-        }
-      ],
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Pick outboard units from the hardware rack library",
-          "text": "Add standard studio rack faceplates (such as bus compressors, 1176, LA-2A, Pultec, API-style EQ, tape deck, or custom 1U units) to your session sheet."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Dial in knob positions, switches, and calibration notes",
-          "text": "Click or drag rotary pots, toggle switches, and pushbuttons to match your physical rack settings and add song, tempo, and patch notes."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Save a plain .recall.json inside your DAW session folder",
-          "text": "Download the human-readable .recall.json file so recall data never gets locked inside proprietary subscription software."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Diff revisions or print vector SVG/PDF sheets",
-          "text": "Load an earlier .recall.json snapshot to highlight only the knobs that moved between Mix Rev 1 and Rev 2, or print clean monochrome studio sheets."
-        }
-      ]
     }
   ]
 }
@@ -344,8 +296,9 @@
 
 <main id="content">
 <section class="block lead" id="workspace">
-  <h1 class="intro">Log hybrid analog racks once, recall them months later.</h1>
-  <p class="sub-intro">Dial in your outboard gear in the browser, save a plain <code>.recall.json</code> file inside your DAW session folder, diff Mix Rev 1 against Rev 2, and print clean white-paper 19-inch rack SVG/PDF recall sheets. Zero logins, zero servers, zero lock-in.</p>
+  <h1 class="intro">Recall sheets for outboard gear and tape machines</h1>
+  <p class="sub-intro">A recall sheet is a record of every knob and switch on your outboard gear, so you can set it back up when a mix needs a change weeks later.</p>
+  <p class="sub-intro">Recall Sheet Studio has templates for 1176, LA-2A, Pultec EQP-1A, API 550A, SSL G-Bus and SSL Fusion style units and the TEAC A-3440, plus a blank one you can label yourself. It prints rack sheets for A4 or Letter, lists what changed between two mixes, and saves a small <code>.recall.json</code> file you can keep in the session folder.</p>
 
   <div class="workspace-tabs" role="tablist" aria-label="Recall Studio Views">
     <div class="tab-group">
@@ -484,8 +437,8 @@
 <!-- GUIDE 01 -->
 <section class="block prose" id="guide-hybrid">
   <h2 class="label-h">guide 01</h2>
-  <h2>Hybrid analog recall without phone photos</h2>
-  <p>Printing mixes through analog compressors, equalizers, and tape gives a record depth and glue, until a band asks for a 1 dB vocal lift three weeks later. Phone photos look fast at midnight, yet they fail on recall day: lens angle shifts where a pointer appears to sit, overhead lights wash out black faceplates, and photos get scattered across camera rolls away from the DAW project.</p>
+  <h2>Why a recall sheet beats phone photos</h2>
+  <p>Phone photos are quick at midnight and hard to read three weeks later, when the band wants the vocal up 1 dB. The lens angle moves the pointer, black faceplates disappear in the light, and the photos live on somebody's phone and not with the session.</p>
   <p>Saving a plain <code>.recall.json</code> file inside your song folder keeps your hardware state next to your DAW project and audio files. Because it is ordinary structured JSON with an open MIT schema, you can read it ten years from now in any text editor without relying on a paid subscription app.</p>
   <ul class="dash">
     <li><strong>Save one file per print pass:</strong> Name snapshots <code>SongName_MixRev1.recall.json</code> and <code>SongName_MixRev2.recall.json</code> right inside the DAW session folder.</li>
@@ -569,84 +522,30 @@
   </div>
 </section>
 
-<!-- ROUTING BOX -->
+<section class="block prose" id="related-tools">
+  <h2>Around the rack</h2>
+  <ul class="dash">
+    <li><a href="https://patchbay.tapetownstudio.com/">Patchbay Craft</a>: print labels for the patchbay the gear is wired to.</li>
+    <li><a href="https://markers.tapetownstudio.com/">Mix Notes to Markers</a>: turn the band&#39;s notes into markers for the recall session.</li>
+    <li><a href="https://null.tapetownstudio.com/">Null &amp; Delta Lab</a>: compare the new print with the old one and hear if the recall is right.</li>
+    <li><a href="https://archive.tapetownstudio.com/">Session Bag</a>: put the session away with the recall file in it.</li>
+  </ul>
+</section>
+
 <section class="block" id="tapetown-studio" aria-labelledby="studio-heading">
   <div class="routing-box">
-    <h2 class="routing-lead" id="studio-heading">Built from daily hybrid analog sessions at Tapetown Studio.</h2>
-    <p class="small">Tapetown Studio mixes and masters post-punk, shoegaze, indie rock, dream pop, slowcore, noise/garage rock, indie folk, Americana, alt-country, indie pop, and live albums remotely for bands in Europe, the UK, the US, Canada, Australia, and Scandinavia. Every project is quoted individually in DKK, EUR, or USD after hearing a rough mix, with no public prices.</p>
-    <div class="routing-grid">
-      <div class="routing-card">
-        <div class="routing-name">Rasmus Bredvig</div>
-        <div class="routing-role">Producer and mixing engineer</div>
-        <p class="small">Hybrid analog mixing for post-punk, shoegaze, indie rock, dream pop, noise/garage rock, and live albums.</p>
-        <div class="routing-links">
-          <a href="https://www.tapetownstudio.com/online-mixing">Online mixing</a>
-          <a href="https://www.tapetownstudio.com/post-punk-mixing">Post-punk</a>
-          <a href="https://www.tapetownstudio.com/shoegaze-mixing">Shoegaze</a>
-          <a href="https://www.tapetownstudio.com/indie-rock-mixing">Indie rock</a>
-          <a href="https://www.tapetownstudio.com/live-recording-mixing">Live albums</a>
-          <a href="https://www.tapetownstudio.com/rasmus-bredvig">Profile</a>
-        </div>
-      </div>
-      <div class="routing-card">
-        <div class="routing-name">Gustav Scheel</div>
-        <div class="routing-role">Mixing and mastering engineer</div>
-        <p class="small">Mixing for indie folk, Americana, alt-country, slowcore, and indie pop, plus dynamic mastering for streaming, vinyl, and cassette.</p>
-        <div class="routing-links">
-          <a href="https://www.tapetownstudio.com/folk-country-mixing">Folk &amp; Americana</a>
-          <a href="https://www.tapetownstudio.com/online-mastering">Online mastering</a>
-          <a href="https://www.tapetownstudio.com/gustav-scheel">Profile</a>
-          <a href="https://www.tapetownstudio.com/contact">Request a quote</a>
-        </div>
-      </div>
-    </div>
-    <p class="small muted">Mastering is handled in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering. Send a rough mix via <a href="https://www.tapetownstudio.com/contact">tapetownstudio.com/contact</a> for a personal quote in DKK, EUR, or USD.</p>
+    <h2 class="routing-lead" id="studio-heading">Mixing at Tapetown Studio</h2>
+    <p class="small">Tapetown Studio does <a href="https://www.tapetownstudio.com/online-mixing">online mixing</a> for bands in Europe, the UK, the US, Canada and Australia. Rasmus Bredvig is producer and mixing engineer, Gustav Scheel is mixing and mastering engineer. Every Tapetown project is quoted individually after hearing a rough mix.</p>
+    <p class="small">From the blog: <a href="https://www.tapetownstudio.com/post/any-outboard-gear-favourites">outboard gear favourites</a>.</p>
   </div>
 </section>
 </main>
 
 <footer class="site-foot">
   <div class="foot-row">
-    <span class="foot-label">Free Tools</span>
     <div class="foot-links">
-      <a href="https://tools.tapetownstudio.com/">All Tools Hub</a>
-      <a href="https://prep.tapetownstudio.com/">Pre-Flight</a>
-      <a href="https://markers.tapetownstudio.com/">Mix Notes to Markers</a>
-      <a href="https://credits.tapetownstudio.com/">Release Credits</a>
-      <a href="https://phase.tapetownstudio.com/">Phase Lab</a>
-      <a href="https://vinylplanner.tapetownstudio.com/">Vinyl & Cassette Planner</a>
-      <a href="https://recall.tapetownstudio.com/" aria-current="page">Recall Sheet</a>
-      <a href="https://acoustics.tapetownstudio.com/">Room Acoustics</a>
-      <a href="https://tempo.tapetownstudio.com/">Tempo Map Extractor</a>
-      <a href="https://archive.tapetownstudio.com/">Session Bag</a>
-      <a href="https://ab.tapetownstudio.com/">A/B Match</a>
-      <a href="https://null.tapetownstudio.com/">Null & Delta Lab</a>
-      <a href="https://patchbay.tapetownstudio.com/">Patchbay Craft</a>
-      <a href="https://loudness.tapetownstudio.com/">Streaming Normalization</a>
-      <a href="https://ir.tapetownstudio.com/">IR Sweep Lab</a>
-      <a href="https://splits.tapetownstudio.com/">Split Sheet Builder</a>
-      <a href="https://mcp.tapetownstudio.com/">MCP Server</a>
-    </div>
-  </div>
-  <div class="foot-row">
-    <span class="foot-label">Directories &amp; Archive</span>
-    <div class="foot-links">
-      <a href="https://sessions.tapetownstudio.com/">Tapetown Sessions</a>
-      <a href="https://indielabels.tapetownstudio.com/">Indie Labels</a>
-      <a href="https://vinylpressing.tapetownstudio.com/">Vinyl Pressing</a>
-      <a href="https://cassetteduplication.tapetownstudio.com/">Cassette Duplication</a>
-      <a href="https://musicblogs.tapetownstudio.com/">Music Blogs</a>
-    </div>
-  </div>
-  <div class="foot-row">
-    <span class="foot-label">Tapetown Studio</span>
-    <div class="foot-links">
-      <a href="https://www.tapetownstudio.com/">Studio Home</a>
-      <a href="https://www.tapetownstudio.com/online-mixing">Online Mixing</a>
-      <a href="https://www.tapetownstudio.com/online-mastering">Online Mastering</a>
-      <a href="https://www.tapetownstudio.com/contact">Contact</a>
-      <a href="https://thereserve.dk/">The Reserve (2027)</a>
-      <a href="https://github.com/tapetown-audio/recall-sheet">GitHub (MIT)</a>
+      <a href="https://tools.tapetownstudio.com/">All 16 free audio tools</a>
+      <a href="https://github.com/Tapetown-Audio/recall-sheet">Source code on GitHub (MIT)</a>
     </div>
   </div>
   <p>Made by <a href="https://www.tapetownstudio.com/">Tapetown Studio</a>: mix studio in central Aarhus (open and operating), recording studio on Djursland, and <a href="https://thereserve.dk/">The Reserve</a> at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus, under 10 minutes from Aarhus Airport), opening in 2027.</p>
