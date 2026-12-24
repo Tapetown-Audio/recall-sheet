@@ -711,3 +711,8 @@ p { margin: 0; }
     height: auto !important;
   }
 }
+
+/* Phones: no sideways page scroll */
+@media screen and (max-width: 640px) {
+  .btn { white-space: normal; }
+}
